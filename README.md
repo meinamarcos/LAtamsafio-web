@@ -29,4 +29,10 @@ La ruta `/download` redirige al enlace de `DOWNLOAD_URL` cuando esa variable exi
 - Menú y año: `public/script.js`
 
 Antes de publicar, reemplazar textos o datos del evento que todavía no estén definidos. No se incluye ningún instalador: debe agregarse el EXE legítimo del proyecto.
-# LAtamsafio-web
+
+
+## Identidad visual y comunidad
+- Las imágenes del hero están en `public/assets/` y se alternan automáticamente cada 45 segundos.
+- El logo oficial se usa en el encabezado y como favicon.
+- El acceso al Discord oficial apunta a https://discord.gg/Yd3psHFXE2.
+- Colores principales: rojo, naranja y amarillo.

@@ -3,21 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#09090f">
+  <meta name="theme-color" content="#160806">
   <meta name="description" content="Descargá LatamSafio, el launcher oficial de nuestro evento de Minecraft.">
   <title>LatamSafio — Launcher oficial</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/webp" href="/assets/latamsafio-logo.webp">
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
   <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <header class="topbar">
     <a class="brand" href="#inicio" aria-label="LatamSafio inicio">
-      <span class="brand-mark">L</span><span>LATAM<span class="brand-accent">SAFIO</span></span>
+      <img class="brand-logo" src="/assets/latamsafio-logo.webp" alt="LatamSafio"><span class="brand-word">LATAM<span class="brand-accent">SAFIO</span></span>
     </a>
-    <nav><a href="#caracteristicas">Características</a><a href="#instalar">Cómo instalar</a><a href="#evento">Evento</a></nav>
+    <nav><a href="#caracteristicas">Características</a><a href="#instalar">Cómo instalar</a><a href="#evento">Evento</a><a href="https://discord.gg/Yd3psHFXE2" target="_blank" rel="noopener">Discord ↗</a></nav>
     <a class="nav-download" href="/download">Descargar <span>↗</span></a>
     <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
   </header>
@@ -34,14 +35,12 @@
         </div>
         <div class="trust-row"><span><i>✓</i> Descarga oficial</span><span><i>✓</i> Windows 10 / 11</span><span><i>✓</i> Fácil instalación</span></div>
       </div>
-      <div class="hero-art" aria-label="Ilustración abstracta de bloques de Minecraft">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="game-cube cube-back"><b></b></div>
-        <div class="game-cube cube-main"><b></b><span>LS</span></div>
-        <div class="game-cube cube-small"><b></b></div>
-        <div class="float-tag tag-top"><span class="tag-dot"></span> LISTO PARA JUGAR</div>
-        <div class="float-tag tag-bottom"><span>✦</span> LATAMSAFIO EVENT</div>
-        <div class="art-glow"></div>
+      <div class="hero-art hero-slideshow" aria-label="Imágenes de LatamSafio">
+        <div class="slide active"><img src="/assets/latamsafio-world.webp" alt="Paisaje de Minecraft de LatamSafio"></div>
+        <div class="slide"><img src="/assets/latamsafio-portal.webp" alt="Portal rojo de LatamSafio"></div>
+        <div class="slide-shade"></div>
+        <div class="slide-caption"><span class="slide-indicator"></span> EL MUNDO DE LATAMSAFIO</div>
+        <div class="slide-count"><span id="slide-number">01</span> / 02</div>
       </div>
     </section>
 
@@ -61,6 +60,14 @@
       </div>
     </section>
 
+    <section class="community wrap" id="comunidad">
+      <div class="community-panel">
+        <div class="community-icon">✦</div>
+        <div><div class="eyebrow">LA COMUNIDAD TE ESPERA</div><h2>La aventura también sigue en <span>Discord.</span></h2><p>Sumate al servidor oficial para recibir novedades, resolver dudas y estar al tanto de LatamSafio.</p></div>
+        <a class="button button-discord" href="https://discord.gg/Yd3psHFXE2" target="_blank" rel="noopener">Unirme al Discord <span>↗</span></a>
+      </div>
+    </section>
+
     <section class="install wrap" id="instalar">
       <div class="install-panel">
         <div><div class="eyebrow">EMPEZÁ EN MINUTOS</div><h2>¿Listo para entrar?</h2><p>Descargá el instalador oficial y seguí estos tres pasos.</p></div>
@@ -76,9 +83,9 @@
   </main>
 
   <footer class="footer wrap">
-    <a class="brand" href="#inicio"><span class="brand-mark">L</span><span>LATAM<span class="brand-accent">SAFIO</span></span></a>
+    <a class="brand" href="#inicio"><img class="brand-logo" src="/assets/latamsafio-logo.webp" alt="LatamSafio"><span class="brand-word">LATAM<span class="brand-accent">SAFIO</span></span></a>
     <span>© <span id="year"></span> LatamSafio. Proyecto comunitario independiente.</span>
-    <a href="#inicio">Volver arriba ↑</a>
+    <a href="https://discord.gg/Yd3psHFXE2" target="_blank" rel="noopener">Discord oficial ↗</a>
   </footer>
   <script src="/script.js"></script>
 </body>
