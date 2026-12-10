@@ -1,0 +1,1 @@
+Cuando tengas el instalador, colocalo en esta carpeta y renombralo exactamente a LatamSafio-Setup.exe. Alternativamente, configura DOWNLOAD_URL en Railway con el enlace público de tu archivo alojado en Cloudflare R2.
